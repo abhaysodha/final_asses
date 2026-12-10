@@ -3,10 +3,9 @@ dist/
 .next/
 .env
 .env.*
-!.env.example
+
 *.log
 *.zip
 .aws/
-.codex/
-.agents/
+
 new.js
